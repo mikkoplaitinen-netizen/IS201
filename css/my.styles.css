@@ -1,0 +1,422 @@
+/* styles for my resume page */
+.resume-section {
+    text-align: center;
+    margin: 60px auto;
+    width: 80%;
+}
+
+.resume-section h2 {
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.resume-section hr {
+    width: 100%;
+    border: none;
+    border-top: 2px solid black;
+    margin: 10px auto 30px;
+}
+
+.resume-section p {
+    max-width: 900px;
+    margin: 0 auto;
+    line-height: 1.6;
+    font-size: 18px; /* match job titles */
+}
+
+
+/* EXPERIENCE SECTION (resume-style) */
+/* Section title stays centered */
+.resume-section {
+    margin: 60px auto;
+    width: 80%;
+}
+
+.resume-section h2 {
+    text-align: center;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.resume-section hr {
+    width: 100%;
+    border: none;
+    border-top: 2px solid black;
+    margin: 10px auto 30px;
+}
+
+/* Job content should be easy to scan */
+.job {
+    text-align: left;
+    margin-bottom: 50px;
+}
+
+.job-title {
+    font-weight: 700;
+    margin: 0;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.job-subtitle {
+    font-weight: 600;
+    font-size: 15px;
+    margin: 0 0 10px 0;
+}
+
+/* Clean bullets (readable) */
+.job-bullets {
+    margin: 0;
+    padding-left: 22px;   /* controls bullet indent */
+}
+
+.job-bullets li {
+    font-size: 15px;
+    margin: 6px 0;
+    line-height: 1.6;
+}
+
+
+
+
+
+/* SCRATCH PAGE CODE */
+
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== HERO VIDEO ===== */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 50vh;          /* top half of screen */
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Video fills hero area */
+.hero-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+}
+
+/* Dark overlay for contrast */
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+/* Text on top of video */
+.hero-text {
+    position: relative;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 64px;
+    letter-spacing: 6px;
+    font-weight: bold;
+}
+
+/* ===== PAGE CONTENT ===== */
+.content {
+    padding: 60px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* ===== NAVIGATION ===== */
+.hawaii-page .navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 50px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    z-index: 10; /* sits above video */
+}
+
+.hawaii-page .nav-name {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.hawaii-page .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.hawaii-page .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* font for the top nav bar */
+.nav-name,
+.nav-links a {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+
+/* overview as well as two column code */
+/* ===== SECTION HEADING (center + line) ===== */
+.section {
+    padding: 70px 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.section-title {
+    text-align: center;
+    font-family: 'Montserrat', sans-serif; /* or Open Sans if you prefer */
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.section-line {
+    width: 60%;
+    max-width: 600px;
+    border: none;
+    border-top: 2px solid black;
+    margin: 10px auto 40px;
+}
+
+/* ===== TWO COLUMN LAYOUT ===== */
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+/* each column block */
+.col {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* optional small heading inside each column */
+.col h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+/* images/videos in columns */
+.media {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+/* responsive: stack columns on phones */
+@media (max-width: 800px) {
+    .two-col {
+        grid-template-columns: 1fr;
+    }
+
+    .section-line {
+        width: 85%;
+    }
+}
+
+/* Narrow the overview text for readability */
+.overview-intro {
+    max-width: 800px;
+    margin: 0 auto 50px; /* centers it and adds space below */
+    font-family: 'Open Sans', sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* ===== POSTS / CARDS ===== */
+.post {
+    background: white;
+    border: 1px solid rgba(0,0,0,0.12);
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.post-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.post-meta {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    opacity: 0.75;
+    margin-bottom: 14px;
+}
+
+.post-text {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 14px;
+}
+
+/* Images + videos in cards */
+.post-media {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+    margin-top: 10px;
+}
+
+/* Tags */
+.post-tags {
+    margin-top: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: rgba(0,0,0,0.06);
+}
+
+/* Two independent columns (not paired rows) */
+.posts-grid {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start; /* key: prevents equal-height feel */
+}
+
+.posts-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 40px; /* space between posts in the same column */
+}
+
+/* Responsive: stack columns on small screens */
+@media (max-width: 800px) {
+    .posts-grid {
+        flex-direction: column;
+    }
+}
+
+
+/* youtube video post */
+.post-embed {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 */
+    height: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-top: 10px;
+}
+
+.post-embed iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+
+/* lists styles */
+/* Lists inside posts should match body text */
+.post-list {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 10px 0 20px 20px; /* indent + spacing */
+}
+
+.post-list li {
+    margin-bottom: 6px;
+}
+
+
+/* on page anchor */
+.back-to-top {
+    text-align: center;
+    margin: 60px 0;
+}
+
+.back-to-top a {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+    color: black;
+}
+
+.back-to-top a:hover {
+    text-decoration: underline;
+}
+
+
+/* tableau Link (live dashboard) */
+.post-tableau {
+    margin-top: 15px;
+}
+
+/* Make Tableau responsive inside cards */
+.post-tableau .tableauPlaceholder {
+    width: 100%;
+}
+
+.post-tableau object {
+    width: 100% !important;
+}
+
+
+.post-tableau {
+    width: 100%;
+    overflow: hidden;
+}
+
+.post-tableau object {
+    width: 100% !important;
+}
